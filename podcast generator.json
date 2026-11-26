@@ -66,7 +66,7 @@
           "parameters": [
             {
               "name": "api-key",
-              "value": "=ap2_1c78c719-e026-4c0b-9d6c-30083c843cc4"
+              "value": "{Api_key}"
             }
           ]
         },
